@@ -2,7 +2,7 @@
 
 ## 1. Faça uma cópia do repositório
 
-### Primeiro, copie o (faça o fork do) repositório. Basta clicar no botão Fork no topo da página. Isso vai criar uma versão de todo o repositório na sua conta.
+ Primeiro, copie o (faça o fork do) repositório. Basta clicar no botão Fork no topo da página. Isso vai criar uma versão de todo o repositório na sua conta.
 
 ## 2. Clone o repositório
 
